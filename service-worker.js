@@ -3,10 +3,7 @@ const urlsToCache = [
   "./",
   "./index.html",
   "./style.css",
-  "./manifest.json",
-  "https://assets.mixkit.co/active_storage/sfx/2869/2869-preview.mp3",
-  "https://assets.mixkit.co/active_storage/sfx/213/213-preview.mp3",
-  "https://assets.mixkit.co/active_storage/sfx/132/132-preview.mp3",
+  "./manifest.json"
 ];
 
 // インストール時にリソースをキャッシュ
